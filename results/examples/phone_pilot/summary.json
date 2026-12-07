@@ -1,0 +1,17 @@
+{
+  "software": "Slanted-edge metrology",
+  "input_mode": "files",
+  "source": [
+    "data/experimental/xiaomi17pro_pilot.jpg"
+  ],
+  "roi_mode": "auto",
+  "requested_roi": null,
+  "auto_size": 128,
+  "encoding_option": "auto",
+  "input_frames": 1,
+  "accepted": 0,
+  "rejected": 1,
+  "capture_error": "",
+  "requested_count": null,
+  "camera_interval_s": null
+}

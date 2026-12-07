@@ -1,0 +1,15 @@
+# Local environments and Python caches
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Personal notes, original captures and one-off reports
+.local-archive/
+results/runs/
+data/experimental/*
+!data/experimental/xiaomi17pro_pilot.jpg
+
+.DS_Store
+Thumbs.db

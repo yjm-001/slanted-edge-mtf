@@ -1,0 +1,11 @@
+﻿source,status,reason,encoding,image_w,image_h,roi_x,roi_y,roi_w,roi_h,tilt_deg,fit_rms_px,mtf50_cycles_per_pixel,preview
+data/synthetic/edge_A_sigma0.8.npy,ok,,linear,256,256,0,0,256,256,5.000000005506634,6.650461722913187e-07,0.2325444603003608,previews/001_edge_A_sigma0.8.png
+data/synthetic/edge_A_sigma1.0.npy,ok,,linear,256,256,0,0,256,256,5.000000000004276,5.165143719975131e-10,0.18647913756535406,previews/002_edge_A_sigma1.0.png
+data/synthetic/edge_A_sigma1.5.npy,ok,,linear,256,256,0,0,256,256,4.999999999999996,1.7763568394002505e-14,0.12470441838227059,previews/003_edge_A_sigma1.5.png
+data/synthetic/edge_A_sigma2.0.npy,ok,,linear,256,256,0,0,256,256,4.999999999999996,1.758503553725828e-14,0.09361191930588553,previews/004_edge_A_sigma2.0.png
+data/synthetic/edge_A_sigma3.0.npy,ok,,linear,256,256,0,0,256,256,4.999999999999996,1.8460441789282214e-14,0.06243459083669423,previews/005_edge_A_sigma3.0.png
+data/synthetic/edge_B_sigma0.8.npy,ok,,linear,256,256,0,0,256,256,4.999999999999996,1.5813567179958505e-14,0.2188824692962586,previews/006_edge_B_sigma0.8.png
+data/synthetic/edge_B_sigma1.0.npy,ok,,linear,256,256,0,0,256,256,4.999999999999996,1.7313784796629085e-14,0.1792669395779936,previews/007_edge_B_sigma1.0.png
+data/synthetic/edge_B_sigma1.5.npy,ok,,linear,256,256,0,0,256,256,4.999999999999996,1.902858784819421e-14,0.12249169473476744,previews/008_edge_B_sigma1.5.png
+data/synthetic/edge_B_sigma2.0.npy,ok,,linear,256,256,0,0,256,256,5.000000000000011,2.9790409838967274e-14,0.0926669908654527,previews/009_edge_B_sigma2.0.png
+data/synthetic/edge_B_sigma3.0.npy,ok,,linear,256,256,0,0,256,256,5.000000000000011,2.19543620515386e-14,0.06215313252390034,previews/010_edge_B_sigma3.0.png

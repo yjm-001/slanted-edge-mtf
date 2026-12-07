@@ -1,0 +1,22 @@
+{
+  "software": "Slanted-edge metrology",
+  "input_mode": "files",
+  "source": [
+    "data/synthetic"
+  ],
+  "roi_mode": "manual",
+  "requested_roi": [
+    0,
+    0,
+    256,
+    256
+  ],
+  "auto_size": 128,
+  "encoding_option": "auto",
+  "input_frames": 10,
+  "accepted": 10,
+  "rejected": 0,
+  "capture_error": "",
+  "requested_count": null,
+  "camera_interval_s": null
+}

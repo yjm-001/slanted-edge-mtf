@@ -1,0 +1,2 @@
+﻿source,status,reason,encoding,image_w,image_h,roi_x,roi_y,roi_w,roi_h,tilt_deg,fit_rms_px,mtf50_cycles_per_pixel,preview
+data/experimental/xiaomi17pro_pilot.jpg,rejected,Row centers deviate from the fitted line by more than 1 pixel RMS.,srgb,4096,2304,1579,1046,128,128,,,,previews/001_xiaomi17pro_pilot.png
